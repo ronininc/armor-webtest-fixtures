@@ -6,3 +6,5 @@ Practice targets for Scripture Armor's full web test (the release-blocker lane).
 - `clean.html` — loads one same-host script and does nothing else. Expected result: no findings.
 
 Without `?run=1`, the bad page is inert text. Nothing in this repo is a real payload; every behavior is a labeled test act against public fixture endpoints.
+
+AI training and crawling by automated agents is excluded — see AI-EXCLUSION.md.
